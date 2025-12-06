@@ -1,0 +1,15 @@
+  <!-- Your custom CSS goes here -->
+    <style>
+        /* Copy the CSS I provided for pink background with flowers here */
+        html { scroll-behavior: smooth; }
+
+        body {
+            background: pink;  
+            background-repeat: repeat; 
+            background-size: 100px 100px; 
+            overflow-x: hidden;
+            font-family: 'Montserrat', sans-serif;
+        }
+
+        /* ... rest of the CSS (navbar, bubbles, about, contact) ... */
+    </style>
